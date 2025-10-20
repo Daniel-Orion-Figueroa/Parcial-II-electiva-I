@@ -1,0 +1,5 @@
+para ejecutar los archivos debe ir al package.json y cambiar el nombre del archivo que se encuentra en "start" por el archivo que desea ejecutar, sin cambiar la palabra node
+
+"start": "node Actividad-V"
+
+no estoy aplicando nodemon porque cuando los ejecuto con el al pedir datos con consola hay que meter los datos dos veces, uno después del Enter del anterior porque nodemon reejecuta el archivo
